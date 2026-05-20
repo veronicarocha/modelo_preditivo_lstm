@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+yfinance
+numpy
+pandas
+tensorflow-cpu
+scikit-learn
+joblib
+psutil
