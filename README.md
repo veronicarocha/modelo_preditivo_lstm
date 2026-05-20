@@ -5,6 +5,15 @@ A aplicação consiste em uma API RESTful que realiza a inferência em tempo rea
 
 ---
 
+
+## Aplicação disponibilizada também no Render
+URL:  https://modelo-preditivo-lstm.onrender.com/docs
+Atenção: por ser o plano free a máquina desliga por inatividade e demora para responder a primeira requisição
+
+### Your free instance will spin down with inactivity, which can delay requests by 50 seconds or more.
+
+
+
 ## Diferenciais de Arquitetura & MLOps Implementados
 
 Utilização de algumas tecnicas:
@@ -135,3 +144,18 @@ você pode abrir o navegador e acessar a interface interativa do Swagger para te
 ```bash
 [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 ```
+
+# Arquitetura Geral
+
+![Arquitetura Geral](resources\1.arquiteturaGeral.png)
+
+
+
+# Arquitetura da Rede LSTM
+
+![Arquitetura da rede LSTM](resources\2.arquiteturaLstm.png)
+
+
+# Fluxo de Inferência
+
+![Fluxo de Inferência](resources\3.fluxoinferencia.png)
