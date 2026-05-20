@@ -148,15 +148,15 @@ você pode abrir o navegador e acessar a interface interativa do Swagger para te
 
 # Arquitetura Geral
 
-![Arquitetura Geral](resources\1.arquiteturaGeral.png)
+![Arquitetura Geral](resources/1.arquiteturaGeral.png)
 
 
 
 # Arquitetura da Rede LSTM
 
-![Arquitetura da rede LSTM](resources\2.arquiteturaLstm.png)
+![Arquitetura da rede LSTM](resources/2.arquiteturaLstm.png)
 
 
 # Fluxo de Inferência
 
-![Fluxo de Inferência](resources\3.fluxoinferencia.png)
+![Fluxo de Inferência](resources/3.fluxoInferencia.png)
