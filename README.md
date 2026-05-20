@@ -8,6 +8,7 @@ A aplicação consiste em uma API RESTful que realiza a inferência em tempo rea
 
 ## Aplicação disponibilizada também no Render
 URL:  https://modelo-preditivo-lstm.onrender.com/docs
+
 Atenção: por ser o plano free a máquina desliga por inatividade e demora para responder a primeira requisição
 
 ### Your free instance will spin down with inactivity, which can delay requests by 50 seconds or more.
